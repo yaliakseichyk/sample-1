@@ -1,0 +1,33 @@
+{
+  "name": "polly-dev",
+  "dockerFile": "Dockerfile",
+  "context": "..",
+  "features": {},
+  "remoteUser": "vscode",
+  "postCreateCommand": "pipx install poetry && cd back && poetry install && cd ../front && yarn install || npm install",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "terminal.integrated.defaultProfile.linux": "fish",
+        "editor.formatOnSave": true,
+        "[python]": {
+          "editor.defaultFormatter": "ms-python.python"
+        },
+        "[typescript]": {
+          "editor.defaultFormatter": "esbenp.prettier-vscode"
+        },
+        "[vue]": {
+          "editor.defaultFormatter": "esbenp.prettier-vscode"
+        }
+      },
+      "extensions": [
+        "ms-python.python",
+        "ms-python.vscode-pylance",
+        "esbenp.prettier-vscode",
+        "ms-azuretools.vscode-docker",
+        "Vue.volar"
+      ]
+    }
+  }
+}
+

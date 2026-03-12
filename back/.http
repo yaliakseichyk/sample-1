@@ -1,0 +1,27 @@
+### Create mortgage calculation (down payment in percents)
+POST http://localhost:8000/api/v1/mortgage/
+Content-Type: application/json
+
+{
+  "purchase_price": 1200000,
+  "interest_rate": 20,
+  "mortgage_term": "5 years",
+  "down_payment_in_percents": 15
+}
+
+###
+### Create mortgage calculation (down payment in dollars)
+POST http://localhost:8000/api/v1/mortgage/
+Content-Type: application/json
+
+{
+  "purchase_price": 1200000,
+  "interest_rate": 20,
+  "mortgage_term": "60 months",
+  "down_payment_in_dollars": 180000
+}
+
+###
+### List mortgage calculations
+GET http://localhost:8000/api/v1/mortgage/
+
